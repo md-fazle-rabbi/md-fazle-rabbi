@@ -1,6 +1,6 @@
 # Fazle Rabbi
 
-Freelance **Full-Stack AI Engineer** specializing in secure production AI systems and workflow automation. Multi-tenant RAG, AI agents and LLM security, from the database to the web app. 50+ clients, 100+ AI agents and 500+ workflows shipped.
+Freelance **AI Engineer** specializing in secure production AI systems and workflow automation. Multi-tenant RAG, AI agents and LLM security, from the database to the web app. 50+ clients, 100+ AI agents and 500+ workflows shipped.
 
 ## Tech
 
@@ -51,7 +51,7 @@ AI Security • AI Red Teaming • RAG Systems • Agent Architectures • Workf
 
 ## Open To
 
-Remote full-time roles, plus freelance and contract work in Full-Stack AI engineering and workflow automation.
+Remote full-time roles, plus freelance and contract work in AI engineering and workflow automation.
 
 ## Contact
 
