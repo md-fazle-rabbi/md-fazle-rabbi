@@ -1,8 +1,8 @@
 # Fazle Rabbi
 
-**Applied AI & Forward Deployed Engineer**
+**Applied AI Engineer & Forward Deployed AI Engineer**
 
-I work with product and engineering teams to turn AI prototypes into production systems. I build and improve production AI agents and RAG applications, with a focus on LLM security and evaluation. My work also covers Python and FastAPI backends, MCP, API integrations, and workflow automation in real business environments.
+I work with product and engineering teams in a forward-deployed role to turn AI prototypes into production systems. I build custom AI agents, RAG chatbots and AI-powered workflows, then integrate, test and harden them for real operating environments. My work also covers Python/FastAPI backend development, REST/GraphQL APIs, webhook integrations, Software QA, LLM security testing and AI evaluation.
 
 **Open to:** Remote full-time roles first · Select freelance and contract projects
 
@@ -17,12 +17,13 @@ I work with product and engineering teams to turn AI prototypes into production 
 
 | Focus | What I build and deliver |
 |---|---|
-| **Applied AI & agents** | Production AI agents, multi-agent systems, tool calling, LangGraph workflows, MCP servers, Claude/OpenAI/Gemini integrations, human-in-the-loop controls. |
-| **RAG & knowledge systems** | RAG chatbots, document Q&A, hybrid BM25 + vector search, embeddings, reranking, CRAG, citations, pgvector/Qdrant, RAGAS evaluations. |
-| **Forward-deployed engineering** | Work with product, operations, and engineering teams to understand workflows, prototype solutions, integrate APIs/CRMs/databases, deploy, debug, and iterate in the real environment. |
-| **LLM security & reliability** | Prompt-injection and jailbreak testing, PII/data-leak prevention, AI red teaming, authorization, audit logs, OWASP LLM Top 10, MITRE ATLAS, evaluation gates. |
-| **AI automation & integrations** | API/REST/GraphQL integration, webhooks, CRM automation, lead routing, data sync, Make.com, n8n, Zapier, GoHighLevel, Twilio, Retell AI. |
-| **Software QA & AI app quality** | QA automation, AI-generated-code testing, API/UI/integration/regression/E2E testing, Playwright, pytest, and production bug fixing. |
+| **Applied AI & agents** | Custom AI agent development, production agents, multi-agent systems, tool calling, LangGraph workflows, MCP servers, Claude/OpenAI/Gemini integrations and human-in-the-loop controls. |
+| **RAG & AI chatbots** | AI chatbot development, RAG chatbot development, document Q&A, customer-support and internal-knowledge assistants, hybrid BM25 + vector search, reranking, citations, pgvector/Qdrant and RAGAS evaluations. |
+| **Forward-deployed engineering** | Work with product, operations and engineering teams in their real environment to understand constraints, integrate APIs/CRMs/databases, deploy, debug and iterate against actual user needs. |
+| **Python backend & API engineering** | Python backend development, FastAPI services, REST/GraphQL APIs, PostgreSQL, Redis, authentication, data validation and webhook handlers. |
+| **LLM security & reliability** | LLM security testing, prompt-injection and jailbreak testing, PII/data-leak testing, AI red teaming, authorization, audit logs, OWASP LLM Top 10, MITRE ATLAS and evaluation gates. |
+| **AI automation & integrations** | AI workflow automation, REST/GraphQL API integration, webhook integrations, CRM automation, lead routing, data sync, Make.com, n8n, Zapier, GoHighLevel, Twilio and Retell AI. |
+| **Software QA & AI app quality** | Manual, functional, usability, web, API, integration, regression and E2E testing; QA automation; AI-generated-code testing; Playwright, pytest and production bug fixing. |
 | **Observability & AI cost control** | Langfuse, OpenTelemetry, tracing, latency/error monitoring, model routing, Redis caching, token budgets, LLM FinOps and cost reporting. |
 
 ## Selected impact
@@ -46,13 +47,13 @@ I work with product and engineering teams to turn AI prototypes into production 
 
 ## Technical skills
 
-- **Languages & backend:** Python, TypeScript, JavaScript, FastAPI, Pydantic v2, Node.js, REST APIs, GraphQL.
+- **Languages & backend:** Python, Python backend development, FastAPI, TypeScript, JavaScript, Pydantic v2, Node.js, REST APIs and GraphQL.
 - **AI & agent frameworks:** LangGraph, LangChain, MCP, LiteLLM, Claude API/Anthropic, OpenAI API, Google Gemini, Voyage AI, tool calling, multi-agent systems.
 - **RAG & data:** RAG, hybrid search, BM25, embeddings, vector search, reranking, CRAG, RAGAS, PostgreSQL, pgvector, Qdrant, Redis, Supabase, Row Level Security.
 - **Frontend:** React, Next.js, Streamlit.
-- **Automation & integration:** Make.com, n8n, Zapier, webhooks, API integration, CRM automation, GoHighLevel, Twilio, Retell AI.
+- **Automation & integration:** Make.com, n8n, Zapier, API and webhook integration, CRM automation, lead routing, data sync, GoHighLevel, Twilio and Retell AI.
 - **Security & governance:** Microsoft Presidio, PII redaction, Keycloak, OAuth2, OPA, prompt-injection defense, garak, OWASP LLM Top 10, OWASP Agentic, MITRE ATLAS, STRIDE, CVSS, GDPR, HIPAA-related safeguards, EU AI Act tooling, SOC 2-aligned controls, Trivy, CodeQL.
-- **QA & evaluation:** Software QA, QA automation, AI-generated-code QA, pytest, Playwright, Vitest, Locust, API/UI/E2E/regression testing, AI evaluations, red teaming, CI quality gates.
+- **QA & evaluation:** Software QA, manual testing, functional testing, usability testing, web and API testing, QA automation, AI-generated-code QA, pytest, Playwright, Vitest, Locust, E2E/regression testing, AI evaluations, red teaming and CI quality gates.
 - **Observability & infrastructure:** Langfuse, OpenTelemetry, Docker, Docker Compose, GitHub Actions, CI/CD, AWS, GCP, Azure, Render, uv.
 
 ## How I work
@@ -70,4 +71,4 @@ Interested in a remote Applied AI / Forward Deployed engineering role, or have a
 
 ---
 
-**Keywords:** Applied AI Engineer · Forward Deployed Engineer · Forward Deployed AI Engineer · AI Engineer · Production AI · AI Agents · Agentic AI · Multi-Agent Systems · RAG · RAG Chatbots · MCP · LLM Security · LLM Evaluation · AI Red Teaming · Python · FastAPI · API Integration · Workflow Automation · CRM Automation · Software QA · QA Automation · LLM Observability · LLM FinOps
+**Keywords:** Applied AI Engineer · Forward Deployed AI Engineer · Custom AI Agent Development · AI Chatbot Development · RAG Chatbot Development · AI Workflow Automation · CRM & Webhook Integration · Python/FastAPI Backend Development · LLM Security Testing · AI Red Teaming · Software QA & QA Automation · AI-Built App Repair · RAG Evaluation · LLM Observability & FinOps
