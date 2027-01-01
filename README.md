@@ -29,6 +29,7 @@ I work with product and engineering teams to turn AI prototypes into production 
 ## Selected impact
 
 - **85% lower monthly LLM spend** in a client project: approximately $14,000 → $2,100 through model routing and usage controls.
+- **Up to 60% less repetitive operational work** in selected workflows through process automation.
 - **1,000+ messages/day:** a client RAG chatbot replaced four separate n8n workflows.
 - **50+ clients, 100+ AI agents, 500+ workflows** delivered or supported across client engagements.
 - **Engineering proof:** RAGAS quality gates, PostgreSQL Row Level Security, PII redaction, signed agent messaging, tamper-evident audit logs, and an agent kill switch tested at under five seconds.
