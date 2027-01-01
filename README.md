@@ -2,7 +2,7 @@
 
 **Applied AI Engineer & Forward Deployed AI Engineer**
 
-I work with product and engineering teams in a forward-deployed role to turn AI prototypes into production systems. I build custom AI agents, RAG chatbots and AI-powered workflows, then integrate, test and harden them for real operating environments. My work also covers Python/FastAPI backend development, REST/GraphQL APIs, webhook integrations, Software QA, LLM security testing and AI evaluation.
+I work with product and engineering teams in a forward-deployed role to turn AI prototypes into production systems. I build custom AI agents, RAG chatbots and AI-powered workflows, then integrate, test and harden them for real operating environments. My engineering work includes Claude API integration, agentic tool use, Model Context Protocol (MCP), AI evaluations and AI-assisted software delivery with human review and CI quality gates. My work also covers Python/FastAPI backend development, REST/GraphQL APIs, webhook integrations, Software QA, LLM security testing and AI evaluation.
 
 **Open to:** Remote full-time roles first · Select freelance and contract projects
 
@@ -17,8 +17,8 @@ I work with product and engineering teams in a forward-deployed role to turn AI 
 
 | Focus | What I build and deliver |
 |---|---|
-| **Applied AI & agents** | Custom AI agent development, production agents, multi-agent systems, tool calling, LangGraph workflows, MCP servers, Claude/OpenAI/Gemini integrations and human-in-the-loop controls. |
-| **RAG & AI chatbots** | AI chatbot development, RAG chatbot development, document Q&A, customer-support and internal-knowledge assistants, hybrid BM25 + vector search, reranking, citations, pgvector/Qdrant and RAGAS evaluations. |
+| **Applied AI & agents** | Custom AI agent development, production agents, multi-agent systems, agentic loops, schema-constrained tool use, parallel tool calling, LangGraph workflows, MCP servers, Claude API/Anthropic, OpenAI and Gemini integrations, and human-in-the-loop controls. |
+| **RAG & AI chatbots** | AI chatbot development, RAG chatbot development, document Q&A, customer-support and internal-knowledge assistants, hybrid BM25 + vector search, reranking, source-grounded answers and citations, pgvector/Qdrant, context selection and RAGAS evaluations. |
 | **Forward-deployed engineering** | Work with product, operations and engineering teams in their real environment to understand constraints, integrate APIs/CRMs/databases, deploy, debug and iterate against actual user needs. |
 | **Python backend & API engineering** | Python backend development, FastAPI services, REST/GraphQL APIs, PostgreSQL, Redis, authentication, data validation and webhook handlers. |
 | **LLM security & reliability** | LLM security testing, prompt-injection and jailbreak testing, PII/data-leak testing, AI red teaming, authorization, audit logs, OWASP LLM Top 10, MITRE ATLAS and evaluation gates. For client engagements, I build and verify project-specific fairness/bias and adversarial-robustness checks in the agreed client environment using approved representative data and privacy controls. |
@@ -49,12 +49,13 @@ I work with product and engineering teams in a forward-deployed role to turn AI 
 ## Technical skills
 
 - **Languages & backend:** Python, Python backend development, FastAPI, TypeScript, JavaScript, Pydantic v2, Node.js, REST APIs and GraphQL.
-- **AI & agent frameworks:** LangGraph, LangChain, MCP, LiteLLM, Claude API/Anthropic, OpenAI API, Google Gemini, Voyage AI, tool calling, multi-agent systems.
-- **RAG & data:** RAG, hybrid search, BM25, embeddings, vector search, reranking, CRAG, RAGAS, PostgreSQL, pgvector, Qdrant, Redis, Supabase, Row Level Security.
+- **AI & agent frameworks:** LangGraph, LangChain, MCP, LiteLLM, Claude API/Anthropic Messages API, OpenAI API, Google Gemini, Voyage AI, agentic loops, schema-constrained and parallel tool use, streaming responses, structured outputs, tool orchestration and multi-agent systems.
+- **RAG & data:** RAG, hybrid search, BM25, embeddings, vector search, reranking, CRAG, RAGAS, retrieval-grounded citations, context engineering, token counting, prompt caching, context-window management, conversation compaction, PostgreSQL, pgvector, Qdrant, Redis, Supabase and Row Level Security.
 - **Frontend:** React, Next.js, Streamlit.
 - **Automation & integration:** Make.com, n8n, Zapier, API and webhook integration, CRM automation, lead routing, data sync, GoHighLevel, Twilio and Retell AI.
 - **Security & governance:** Microsoft Presidio, PII redaction, HIPAA Safe Harbor-oriented de-identification workflows, Colorado ADMT (SB26-189) readiness, Keycloak, OAuth2, OPA, prompt-injection defense, garak, OWASP LLM Top 10, OWASP Agentic, MITRE ATLAS, STRIDE, CVSS, GDPR, EU AI Act tooling, SOC 2-aligned controls, Trivy and CodeQL.
-- **QA & evaluation:** Software QA, manual testing, functional testing, usability testing, web and API testing, QA automation, AI-generated-code QA, pytest, Playwright, Vitest, Locust, E2E/regression testing, AI evaluations, red teaming and CI quality gates.
+- **QA & evaluation:** Software QA, manual testing, functional testing, usability testing, web and API testing, QA automation, AI-generated-code QA, pytest, Playwright, Vitest, Locust, E2E/regression testing, LLM-as-a-judge evaluation, evaluation datasets and rubrics, prompt regression tests, CI evaluation gates, production quality monitoring, drift detection, red teaming and release checks.
+- **AI-native software delivery:** Claude Code, AI coding agents, Explore-Plan-Code-Commit workflows, CLAUDE.md project instructions, reusable agent skills, subagent delegation, hooks, permission boundaries, context management, AI-assisted code review, test-driven verification and human-approved releases.
 - **Observability & infrastructure:** Langfuse, OpenTelemetry, Docker, Docker Compose, GitHub Actions, CI/CD, AWS, GCP, Azure, Render, uv.
 
 Regulatory-readiness work is technical implementation support, not legal advice, certification or an expert de-identification determination. HIPAA Safe Harbor still requires the covered entity to assess whether it has actual knowledge that the remaining data could identify an individual; Colorado ADMT applicability and legal interpretation should be confirmed with the customer’s privacy/legal team.
