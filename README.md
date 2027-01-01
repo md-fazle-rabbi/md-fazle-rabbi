@@ -22,6 +22,7 @@ I work with product and engineering teams in a forward-deployed role to turn AI 
 | **Forward-deployed engineering** | Work with product, operations and engineering teams in their real environment to understand constraints, integrate APIs/CRMs/databases, deploy, debug and iterate against actual user needs. |
 | **Python backend & API engineering** | Python backend development, FastAPI services, REST/GraphQL APIs, PostgreSQL, Redis, authentication, data validation and webhook handlers. |
 | **LLM security & reliability** | LLM security testing, prompt-injection and jailbreak testing, PII/data-leak testing, AI red teaming, authorization, audit logs, OWASP LLM Top 10, MITRE ATLAS and evaluation gates. |
+| **Regulatory-readiness engineering** | HIPAA Safe Harbor-oriented PHI de-identification workflows, 18 identifier categories, validation and review evidence; Colorado ADMT (SB26-189) technical documentation, change records and human-review/deployer workflows for covered systems. |
 | **AI automation & integrations** | AI workflow automation, REST/GraphQL API integration, webhook integrations, CRM automation, lead routing, data sync, Make.com, n8n, Zapier, GoHighLevel, Twilio and Retell AI. |
 | **Software QA & AI app quality** | Manual, functional, usability, web, API, integration, regression and E2E testing; QA automation; AI-generated-code testing; Playwright, pytest and production bug fixing. |
 | **Observability & AI cost control** | Langfuse, OpenTelemetry, tracing, latency/error monitoring, model routing, Redis caching, token budgets, LLM FinOps and cost reporting. |
@@ -52,9 +53,11 @@ I work with product and engineering teams in a forward-deployed role to turn AI 
 - **RAG & data:** RAG, hybrid search, BM25, embeddings, vector search, reranking, CRAG, RAGAS, PostgreSQL, pgvector, Qdrant, Redis, Supabase, Row Level Security.
 - **Frontend:** React, Next.js, Streamlit.
 - **Automation & integration:** Make.com, n8n, Zapier, API and webhook integration, CRM automation, lead routing, data sync, GoHighLevel, Twilio and Retell AI.
-- **Security & governance:** Microsoft Presidio, PII redaction, Keycloak, OAuth2, OPA, prompt-injection defense, garak, OWASP LLM Top 10, OWASP Agentic, MITRE ATLAS, STRIDE, CVSS, GDPR, HIPAA-related safeguards, EU AI Act tooling, SOC 2-aligned controls, Trivy, CodeQL.
+- **Security & governance:** Microsoft Presidio, PII redaction, HIPAA Safe Harbor-oriented de-identification workflows, Colorado ADMT (SB26-189) readiness, Keycloak, OAuth2, OPA, prompt-injection defense, garak, OWASP LLM Top 10, OWASP Agentic, MITRE ATLAS, STRIDE, CVSS, GDPR, EU AI Act tooling, SOC 2-aligned controls, Trivy and CodeQL.
 - **QA & evaluation:** Software QA, manual testing, functional testing, usability testing, web and API testing, QA automation, AI-generated-code QA, pytest, Playwright, Vitest, Locust, E2E/regression testing, AI evaluations, red teaming and CI quality gates.
 - **Observability & infrastructure:** Langfuse, OpenTelemetry, Docker, Docker Compose, GitHub Actions, CI/CD, AWS, GCP, Azure, Render, uv.
+
+Regulatory-readiness work is technical implementation support, not legal advice, certification or an expert de-identification determination. HIPAA Safe Harbor still requires the covered entity to assess whether it has actual knowledge that the remaining data could identify an individual; Colorado ADMT applicability and legal interpretation should be confirmed with the customer’s privacy/legal team.
 
 ## How I work
 
@@ -71,4 +74,4 @@ Interested in a remote Applied AI / Forward Deployed engineering role, or have a
 
 ---
 
-**Keywords:** Applied AI Engineer · Forward Deployed AI Engineer · Custom AI Agent Development · AI Chatbot Development · RAG Chatbot Development · AI Workflow Automation · CRM & Webhook Integration · Python/FastAPI Backend Development · LLM Security Testing · AI Red Teaming · Software QA & QA Automation · AI-Built App Repair · RAG Evaluation · LLM Observability & FinOps
+**Keywords:** Applied AI Engineer · Forward Deployed AI Engineer · Custom AI Agent Development · AI Chatbot Development · RAG Chatbot Development · AI Workflow Automation · CRM & Webhook Integration · Python/FastAPI Backend Development · LLM Security Testing · AI Red Teaming · HIPAA Safe Harbor De-identification · Colorado ADMT (SB26-189) Readiness · Compliance-Ready AI Engineering · Software QA & QA Automation · AI-Built App Repair · RAG Evaluation · LLM Observability & FinOps
