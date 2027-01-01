@@ -1,9 +1,8 @@
 # Fazle Rabbi
 
-**Applied AI & Forward Deployed Engineer**  
-Production AI Agents & RAG · LLM Security & Evals · Python, FastAPI & MCP · API Integration & Workflow Automation
+**Applied AI & Forward Deployed Engineer**
 
-I work with product and engineering teams to turn AI prototypes into production systems. I design, integrate, evaluate, and improve AI agents, RAG applications, and AI-powered workflows in real business environments.
+I work with product and engineering teams to turn AI prototypes into production systems. I build and improve production AI agents and RAG applications, with a focus on LLM security and evaluation. My work also covers Python and FastAPI backends, MCP, API integrations, and workflow automation in real business environments.
 
 **Open to:** Remote full-time roles first · Select freelance and contract projects
 
