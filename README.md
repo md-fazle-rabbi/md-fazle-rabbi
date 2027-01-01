@@ -8,7 +8,7 @@ I work with product and engineering teams to turn AI prototypes into production 
 **Open to:** Remote full-time roles first · Select freelance and contract projects
 
 **Proof:** 50+ clients · 100+ AI agents · 500+ workflows · $1M+ in client revenue supported  
-**Upwork:** [Top Rated · 100% Job Success Score](https://www.upwork.com/freelancers/~0198673ffd9acb245b)
+**Upwork reputation:** Top Rated · 100% Job Success Score
 
 [Email](mailto:mfrabbi.ai@gmail.com) · [LinkedIn](https://www.linkedin.com/in/fazle-rabbi-ai/) · [Book a project-fit call](https://cal.com/fazle-rabbi/project-fit-call)
 
@@ -67,7 +67,7 @@ Interested in a remote Applied AI / Forward Deployed engineering role, or have a
 - **Email:** [mfrabbi.ai@gmail.com](mailto:mfrabbi.ai@gmail.com)
 - **LinkedIn:** [Fazle Rabbi](https://www.linkedin.com/in/fazle-rabbi-ai/)
 - **Project-fit call:** [Book 20 minutes](https://cal.com/fazle-rabbi/project-fit-call)
-- **Freelance reputation:** [Upwork Top Rated · 100% JSS](https://www.upwork.com/freelancers/~0198673ffd9acb245b)
+- **Upwork reputation:** Top Rated · 100% JSS
 
 ---
 
