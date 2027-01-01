@@ -17,7 +17,7 @@ I work with SaaS teams, software companies, agencies, and business owners who ne
 You do not need to know which framework to choose. Start with the business problem. I can help scope the right technical solution.
 
 ### AI agents and business assistants
-Custom AI agents that can understand a task, retrieve information, call approved tools, and work across business systems. This includes agent workflows, tool calling, MCP (Model Context Protocol), human approval steps, and safeguards for actions that need oversight.
+Custom AI agents that can understand a task, retrieve information, call approved tools, and work across business systems. This includes single-agent and multi-agent workflows, voice AI agents, tool calling, MCP (Model Context Protocol), human approval steps, and safeguards for actions that need oversight.
 
 ### RAG chatbots and knowledge assistants
 AI chatbots grounded in your documents, product information, policies, or internal knowledge. I build retrieval-augmented generation (RAG) systems with hybrid search, vector search, reranking, source citations, access controls, and quality evaluations to reduce unsupported answers.
@@ -32,7 +32,7 @@ Connect AI features to existing websites, software products, CRMs, and internal 
 Assess and improve AI application security and reliability. Work can include prompt-injection testing, jailbreak testing, PII and data-leakage checks, authorization, audit trails, model evaluation, red teaming, and controls informed by OWASP LLM Top 10 and MITRE ATLAS.
 
 ### Software QA and AI-generated-code QA
-Test web applications and AI-built software before release. This includes API, UI, integration, regression, and end-to-end testing, plus checks for broken workflows, unsafe AI behaviour, data exposure, and unreliable generated code.
+Test web applications and AI-built software before release. This includes QA automation, API, UI, integration, regression, and end-to-end testing, plus checks for broken workflows, unsafe AI behaviour, data exposure, and unreliable AI-generated code.
 
 ### LLM observability and cost optimization
 Make AI usage easier to monitor and control. I work on model routing, caching, token and budget controls, latency monitoring, trace-based debugging, and cost reporting so teams can understand what their AI systems are doing and what they cost.
@@ -51,6 +51,7 @@ Examples from client work and documented portfolio projects:
 - **RAG evaluation:** The platform includes a RAGAS quality gate for faithfulness, answer relevancy, and context precision. A five-question evaluation set scored 1.00, 0.86, and 1.00 respectively; CI thresholds are 0.90, 0.85, and 0.80.
 - **LLM security testing:** A 25-probe local red-team test found three bypasses before a PII-redaction fix and zero on the re-test. This was one run per version against a synthetic tenant, so it is an engineering signal, not a security certification.
 - **Auditable systems:** Portfolio work includes PostgreSQL Row Level Security, PII redaction, signed agent messages, and hash-chained, insert-only audit logs.
+- **Open-source engineering:** Both flagship public repositories are MIT-licensed and include automated tests and CI workflows.
 
 Results depend on the system, data, traffic, and scope. I define acceptance criteria and test against them rather than promising the same metric for every project.
 
